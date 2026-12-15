@@ -1,0 +1,6 @@
+{
+  "name": "konfetti",
+  "version": "0.2.0",
+  "description": "Confetti cannons, fireworks and Nyan Cat when you send a prompt and when Claude finishes",
+  "author": { "name": "Tim Burkert" }
+}

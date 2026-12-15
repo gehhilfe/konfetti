@@ -1,0 +1,5 @@
+{
+  "name": "konfetti-local",
+  "owner": { "name": "Tim Burkert" },
+  "plugins": [{ "name": "konfetti", "source": "./" }]
+}
